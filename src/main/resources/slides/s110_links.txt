@@ -5,5 +5,5 @@
 * Let's Take a Look at... KIP-932: Queues for Kafka!
   https://www.morling.dev/blog/kip-932-queues-for-kafka/
 * Kafka queues: now and in the future
-  https://softwaremill.com/kafka-queues-now-and-in-the-future/#kafka-queues-now-and-in-the-future
+  https://softwaremill.com/kafka-queues-now-and-in-the-future/
 
