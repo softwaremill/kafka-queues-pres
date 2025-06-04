@@ -18,5 +18,5 @@
                     ╚══▀▀═╝  ╚═════╝ ╚══════╝ ╚═════╝ ╚══════╝╚══════╝
 
 
-                   Confluent & Snowflake Meetup
+                       Kafka Warsaw Meetup
                            5 Jun 2025
