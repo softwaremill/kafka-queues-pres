@@ -9,4 +9,4 @@ Share groups:
 New components, managed by the broker, with in-memory views:
 ⭐️ group coordinator (co-located with the leader of `__consumer_offsets`)
 ⭐️ share coordinator (co-located with the leader of `__share_group_state`)
-⭐️ share-partition leader
+⭐️ share-partition leader (co-located with the leader of the partition)
